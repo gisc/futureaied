@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Future AI Ed: High school</title>
+<meta name="description" content="Seven big questions about how AI really works, explored the Singapore way.">
+<link rel="stylesheet" href="../fae/style.css">
+<style>
+body { margin: 0; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; background: #f7f4ee; color: #201a2e; }
+.fae-shell { max-width: 1040px; margin: 0 auto; padding: 20px 16px 40px; }
+.fae-top { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; margin-bottom: 6px; }
+.fae-top h1 { font-size: 22px; margin: 0 12px 0 0; }
+.fae-top nav { display: flex; gap: 8px; }
+.fae-top nav a { padding: 7px 15px; border-radius: 999px; background: #efe9ff; color: #312e81; text-decoration: none; font-weight: 700; font-size: 14px; }
+.fae-top nav a.here { background: #312e81; color: #fff; }
+.fae-tag { margin: 0 0 16px; font-size: 14px; color: #5b5470; }
+.fae-foot { margin-top: 26px; font-size: 13px; color: #6b6480; }
+</style>
+</head>
+<body>
+<div class="fae-shell">
+  <div class="fae-top"><h1>Future AI Ed</h1><nav>
+    <a href="../">Overview</a><a href="../primary/">Primary</a><a href="../secondary/" class="here">High school</a>
+  </nav></div>
+  <div id="app" class="fae"></div>
+  <p class="fae-foot">Made for Singapore classrooms and families. Answers are checked on your device; nothing is sent anywhere.</p>
+</div>
+<script>
+window.FAE_LINKS = { overview: '../', primary: '../primary/', secondary: '../secondary/' };
+window.FAE_IMG = new Proxy({}, { get: function (t, k) { return '../assets/' + k; } });
+</script>
+<script src="../fae/content.js"></script>
+<script src="../fae/views.js"></script>
+<script>document.getElementById('app').innerHTML = window.__faeHtml('secondary'); window.__faeWire('secondary', document.getElementById('app'));</script>
+</body>
+</html>
